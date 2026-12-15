@@ -218,6 +218,7 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/ijzicht/bert-haanstrakade-46-amsterdam-16524": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/new-amsterdam/gustav-mahlerlaan-130-amsterdam-11518": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/new-amsterdam/gustav-mahlerlaan-66-amsterdam-8225": "2026-12-15",
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1047-amsterdam-186728": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1049-amsterdam-186767": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1145-amsterdam-187738": "2026-12-15",
@@ -229,8 +230,12 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/westerdoksdijk/westerdok-266-amsterdam-38135": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/westerdoksdijk/westerdok-92-amsterdam-38066": "2026-12-15"
  },
- "_alert_keys": {},
- "_alerted": {},
+ "_alert_keys": {
+  "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam"
+ },
+ "_alerted": {
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15"
+ },
  "vb&t Amsterdam": {
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-565": "2026-12-15",
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-595": "2026-12-15",
