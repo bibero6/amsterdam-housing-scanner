@@ -211,9 +211,13 @@ def parse_slug(url):
         return None, None
     # Some sites end the URL with a bare record number - Van der Linden uses
     # /huurwoning/Cruquiusweg-85-Amsterdam/2627/ - so step back to the slug.
-    slug = segs[-1]
-    if re.fullmatch(r"\d+", slug) and len(segs) > 1:
-        slug = segs[-2]
+    # Wooove goes further: /Amsterdam/Hullenbergweg-22B81/35101555/tehuur.html,
+    # so step back over generic page names as well as record numbers.
+    i = len(segs) - 1
+    while i > 0 and (re.fullmatch(r"\d+", segs[i])
+                     or re.fullmatch(r"(te-?huur|index|detail)\.html?", segs[i], re.I)):
+        i -= 1
+    slug = segs[i]
     parts = [p for p in slug.split("-") if p]
 
     # Some sites put the city in its own path segment rather than the slug -
