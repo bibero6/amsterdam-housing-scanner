@@ -74,6 +74,7 @@
   "https://ikwilhuren.nu/object/amsterdam-1076dt-171-eosstraat-2f95de790851001323f59ae5d021f479/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1076dz-216-afroditekade-5c92278c0cceb7a272179658574152ef/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1078kl-30-r-wielingenstraat-f0f8b9f9e8ee8ee70248fe0b057148ac/": "2026-12-15",
+  "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://ikwilhuren.nu/object/amsterdam-1086va-909-haringbuisdijk-dafce730e10cd59484b49103f93c84c4/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1095me-162-mary-van-der-sluisstraat-0593c5c52c46c4b19374b5c6296be02a/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1096ds-274-solitudolaan-91b00991ebabf560c2025138fc55a44e/": "2026-12-15",
@@ -242,9 +243,11 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/westerdoksdijk/westerdok-92-amsterdam-38066": "2026-12-15"
  },
  "_alert_keys": {
+  "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam"
  },
  "_alerted": {
+  "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15"
  },
  "vb&t Amsterdam": {
