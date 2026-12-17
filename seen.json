@@ -258,11 +258,13 @@
  "_alert_keys": {
   "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
   "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
+  "jacob van lennepkade|1228|81": "2026-12-17|de Alliantie middensegment",
   "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
   "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur"
  },
  "_alerted": {
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
@@ -270,6 +272,7 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33g-amsterdam-105828": "2026-12-17"
  },
  "de Alliantie middensegment": {
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16"
  },
  "vb&t Amsterdam": {
