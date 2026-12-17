@@ -246,6 +246,7 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1163-amsterdam-186617": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-891-amsterdam-188684": "2026-12-16",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33b-amsterdam-105834": "2026-12-15",
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33g-amsterdam-105828": "2026-12-17",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33k-amsterdam-105830": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/westerdoksdijk/westerdok-266-amsterdam-38135": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/westerdoksdijk/westerdok-92-amsterdam-38066": "2026-12-15"
@@ -258,6 +259,7 @@
  "_alert_keys": {
   "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
   "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
+  "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
   "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur"
  },
@@ -265,7 +267,8 @@
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
-  "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15"
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15",
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33g-amsterdam-105828": "2026-12-17"
  },
  "de Alliantie middensegment": {
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16"
