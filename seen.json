@@ -23,7 +23,9 @@
  },
  "Eigen Haard middenhuur": {
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395611-amsterdam-noord-naardermeerstraat-49": "2026-12-15",
-  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395651-amsterdam-oost-sumatrastraat-364": "2026-12-15"
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395651-amsterdam-oost-sumatrastraat-364": "2026-12-15",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17"
  },
  "Heimstaden": {
   "https://heimstaden.com/nl/huurwoningen/AMSTERDAM-85m\u00b2-edb08d5e-4fe0-43d4-9057-421ab4282756/": "2026-12-15"
@@ -254,10 +256,14 @@
  },
  "_alert_keys": {
   "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
-  "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam"
+  "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
+  "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
+  "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur"
  },
  "_alerted": {
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15"
  },
  "de Alliantie middensegment": {
