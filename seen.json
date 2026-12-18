@@ -268,12 +268,14 @@
   "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
   "jacob van lennepkade|1228|81": "2026-12-17|de Alliantie middensegment",
   "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
+  "pampuslaan|1228|76": "2026-12-18|de Alliantie middensegment",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
   "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur"
  },
  "_alerted": {
   "https://codomo.eu/homes/nl/en/amsterdam/7even/overschiestraat-170-b42": "2026-12-17",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18",
   "https://ikwilhuren.nu/object/amsterdam-1043ch-76-heathrowstraat-58467391f88bd8fdcff9c5706c61d654/": "2026-12-18",
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
@@ -283,7 +285,8 @@
  },
  "de Alliantie middensegment": {
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
-  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16"
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16",
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18"
  },
  "vb&t Amsterdam": {
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-565": "2026-12-15",
