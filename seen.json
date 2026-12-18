@@ -252,6 +252,7 @@
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1151-amsterdam-186768": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-1163-amsterdam-186617": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/singelblok/elzenhagensingel-891-amsterdam-188684": "2026-12-16",
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-15b-amsterdam-105612": "2026-12-18",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33b-amsterdam-105834": "2026-12-15",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33g-amsterdam-105828": "2026-12-17",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33k-amsterdam-105830": "2026-12-15",
@@ -267,6 +268,7 @@
   "heathrowstraat|1302|49": "2026-12-18|MVGM Amsterdam",
   "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
   "jacob van lennepkade|1228|81": "2026-12-17|de Alliantie middensegment",
+  "osdorper ban b|1134|15": "2026-12-18|Vesteda Amsterdam",
   "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
   "pampuslaan|1228|76": "2026-12-18|de Alliantie middensegment",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
@@ -281,12 +283,14 @@
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15",
+  "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-15b-amsterdam-105612": "2026-12-18",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/the-ox/osdorper-ban-33g-amsterdam-105828": "2026-12-17"
  },
  "de Alliantie middensegment": {
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16",
-  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18"
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18",
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/scheldestraat-78-2": "2026-12-18"
  },
  "vb&t Amsterdam": {
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-565": "2026-12-15",
