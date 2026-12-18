@@ -78,6 +78,7 @@
   "https://ikwilhuren.nu/object/amsterdam-1033sc-7-d5-kraanspoor-9eb83f89b32365ba6b21fc7b9095e98e/": "2026-12-16",
   "https://ikwilhuren.nu/object/amsterdam-1033sc-7-l4-kraanspoor-410a11212b165b52f240d3767a953657/": "2026-12-16",
   "https://ikwilhuren.nu/object/amsterdam-1043ch-288-heathrowstraat-b74fb091d4ed131e5f2eacc9373360cb/": "2026-12-15",
+  "https://ikwilhuren.nu/object/amsterdam-1043ch-76-heathrowstraat-58467391f88bd8fdcff9c5706c61d654/": "2026-12-18",
   "https://ikwilhuren.nu/object/amsterdam-1076dm-40-hestiastraat-cd1c8a0c547db58a92a666c264c43f58/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1076dp-78-afroditekade-90d69c3c18bd95d24d8f1bd8797e2f4c/": "2026-12-15",
   "https://ikwilhuren.nu/object/amsterdam-1076ds-61-rheastraat-2bf39523e3069ee9a76203209fd07b0c/": "2026-12-15",
@@ -263,6 +264,7 @@
  },
  "_alert_keys": {
   "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
+  "heathrowstraat|1302|49": "2026-12-18|MVGM Amsterdam",
   "jaargetijden|1263|55": "2026-12-17|Eigen Haard middenhuur",
   "jacob van lennepkade|1228|81": "2026-12-17|de Alliantie middensegment",
   "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
@@ -272,6 +274,7 @@
  "_alerted": {
   "https://codomo.eu/homes/nl/en/amsterdam/7even/overschiestraat-170-b42": "2026-12-17",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
+  "https://ikwilhuren.nu/object/amsterdam-1043ch-76-heathrowstraat-58467391f88bd8fdcff9c5706c61d654/": "2026-12-18",
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
