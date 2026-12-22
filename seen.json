@@ -33,6 +33,7 @@
  },
  "Eigen Haard middenhuur": {
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395611-amsterdam-noord-naardermeerstraat-49": "2026-12-15",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395618-amsterdam-noord-zwanenplein-44": "2026-12-22",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395651-amsterdam-oost-sumatrastraat-364": "2026-12-15",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
@@ -298,7 +299,8 @@
   "pampuslaan|1228|76": "2026-12-18|de Alliantie middensegment",
   "president kennedylaan|960|36": "2026-12-19|Eigen Haard middenhuur",
   "schinkelkade|1410|67": "2026-12-15|Vesteda Amsterdam",
-  "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur"
+  "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur",
+  "zwanenplein|960|43": "2026-12-22|Eigen Haard middenhuur"
  },
  "_alerted": {
   "https://codomo.eu/homes/nl/en/amsterdam/7even/overschiestraat-170-b42": "2026-12-17",
@@ -307,6 +309,7 @@
   "https://ikwilhuren.nu/object/amsterdam-1043ch-76-heathrowstraat-58467391f88bd8fdcff9c5706c61d654/": "2026-12-18",
   "https://ikwilhuren.nu/object/amsterdam-1086va-181-haringbuisdijk-1dbc6d09171972323f4cfa7467ae8379/": "2026-12-21",
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395618-amsterdam-noord-zwanenplein-44": "2026-12-22",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396779-amsterdam-zuid-president-kennedylaan-323": "2026-12-19",
