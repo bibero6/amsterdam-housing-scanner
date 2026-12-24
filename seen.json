@@ -32,14 +32,17 @@
   "https://www.vanderlinden.nl/huurwoning/Zeeburgerkade-1470-Amsterdam/2698/": "2026-12-15"
  },
  "Eigen Haard middenhuur": {
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/394439-amsterdam-zuidoost-meernhof-154": "2026-12-24",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395611-amsterdam-noord-naardermeerstraat-49": "2026-12-15",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395618-amsterdam-noord-zwanenplein-44": "2026-12-22",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395651-amsterdam-oost-sumatrastraat-364": "2026-12-15",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395686-amsterdam-noord-andoornstraat-11": "2026-12-24",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396779-amsterdam-zuid-president-kennedylaan-323": "2026-12-19",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397441-amsterdam-nieuw-west-louise-marie-loeberplantsoen-133": "2026-12-23",
-  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397451-amsterdam-nieuw-west-johannes-poststraat-9-2": "2026-12-23"
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397451-amsterdam-nieuw-west-johannes-poststraat-9-2": "2026-12-23",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397626-amsterdam-noord-wingerdweg-93-1": "2026-12-24"
  },
  "Heimstaden": {
   "https://heimstaden.com/nl/huurwoningen/AMSTERDAM-85m\u00b2-edb08d5e-4fe0-43d4-9057-421ab4282756/": "2026-12-15"
@@ -303,6 +306,7 @@
   "https://hurenbijwooove.nl/Amsterdam/Karspeldreef-16B302/35392070/tehuur.html": "2026-12-16"
  },
  "_alert_keys": {
+  "andoornstraat|1125|73": "2026-12-24|Eigen Haard middenhuur",
   "dulcie septemberpad|1228|50": "2026-12-21|Van der Linden (makelaar)",
   "haringbuisdijk|1306|38": "2026-12-16|MVGM Amsterdam",
   "haringbuisdijk|1306|39": "2026-12-21|MVGM Amsterdam",
@@ -312,6 +316,7 @@
   "johannes poststraat|1000|50": "2026-12-23|Eigen Haard middenhuur",
   "lorriestraat|1385|50": "2026-12-18|Van der Linden (makelaar)",
   "louise marie loeberplantsoen|1250|63": "2026-12-23|Eigen Haard middenhuur",
+  "meernhof|1000|60": "2026-12-24|Eigen Haard middenhuur",
   "osdorper ban b|1134|15": "2026-12-18|Vesteda Amsterdam",
   "osdorper ban g|1134|33": "2026-12-17|Vesteda Amsterdam",
   "pampuslaan|1228|76": "2026-12-18|de Alliantie middensegment",
@@ -320,6 +325,7 @@
   "spaklerweg|1228|61": "2026-12-22|vb&t Amsterdam",
   "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur",
   "trompenburgstraat|1228|58": "2026-12-22|de Alliantie middensegment",
+  "wingerdweg|1125|65": "2026-12-24|Eigen Haard middenhuur",
   "zwanenplein|960|43": "2026-12-22|Eigen Haard middenhuur"
  },
  "_alerted": {
@@ -331,12 +337,15 @@
   "https://ikwilhuren.nu/object/amsterdam-1086va-181-haringbuisdijk-1dbc6d09171972323f4cfa7467ae8379/": "2026-12-21",
   "https://ikwilhuren.nu/object/amsterdam-1086va-851-haringbuisdijk-e462bd320bbdb8f1e55ab2a9837ff002/": "2026-12-16",
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-spaklerweg-12c33": "2026-12-22",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/394439-amsterdam-zuidoost-meernhof-154": "2026-12-24",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395618-amsterdam-noord-zwanenplein-44": "2026-12-22",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395686-amsterdam-noord-andoornstraat-11": "2026-12-24",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/395693-amsterdam-zuidoost-jaargetijden-46": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396287-amsterdam-zuidoost-terletstraat-11": "2026-12-17",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/396779-amsterdam-zuid-president-kennedylaan-323": "2026-12-19",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397441-amsterdam-nieuw-west-louise-marie-loeberplantsoen-133": "2026-12-23",
   "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397451-amsterdam-nieuw-west-johannes-poststraat-9-2": "2026-12-23",
+  "https://www.eigenhaard.nl/te-huur/vrije-sector-huur/397626-amsterdam-noord-wingerdweg-93-1": "2026-12-24",
   "https://www.vanderlinden.nl/huurwoning/Dulcie-Septemberpad-49-Amsterdam/2768/": "2026-12-21",
   "https://www.vanderlinden.nl/huurwoning/Lorriestraat-15-Amsterdam/2760/": "2026-12-18",
   "https://www.vesteda.com/nl/huurwoningen-amsterdam/schinkelhof/schinkelkade-67a15-amsterdam-10330": "2026-12-15",
