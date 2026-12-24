@@ -771,6 +771,14 @@ def grade(price, area):
     return ppm, "🔴", "worse value per m² than where you live now"
 
 
+# Niko's dream complex: B'mine on Bercylaan (Overhoeks). A new flat there jumps
+# the queue and gets a loud header, because its mid-rent flats go by lottery
+# within a few days.
+def is_dream(url):
+    u = url.lower()
+    return "1031kp" in u and "bercylaan" in u and "parkeerplaats" not in u
+
+
 def format_alert(site, url, info):
     address = info["address"] or "?"
     street, _, city = address.partition(",")
@@ -805,6 +813,9 @@ def format_alert(site, url, info):
     if info["status"] == "under_offer":
         lines.append("<i>already under offer - waiting list only</i>")
 
+    if is_dream(url):
+        lines.insert(0, "🚨🚨 <b>B'MINE - YOUR DREAM COMPLEX</b> 🚨🚨\n"
+                        "<b>Lottery: send the viewing request today.</b>")
     lines.append("<i>%s</i>" % site)
     return "\n".join(lines) + "\n\n" + url
 
@@ -1030,7 +1041,9 @@ def main():
     log("\n%d new listing(s) worth telling you about." % len(alerts))
 
     # Best value per m² first - if a run is capped, the good ones still arrive.
-    alerts.sort(key=lambda a: (a[2]["price"] / a[2]["area"]) if (a[2]["price"] and a[2]["area"]) else 99)
+    # B'mine first, then best value per m² - if a run is capped, the good ones still arrive.
+    alerts.sort(key=lambda a: (0 if is_dream(a[1]) else 1,
+                               (a[2]["price"] / a[2]["area"]) if (a[2]["price"] and a[2]["area"]) else 99))
     to_send = alerts[:MAX_ALERTS_PER_RUN]
     if to_send:
         log("\nLooking up distances from Centraal...")
