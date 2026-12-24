@@ -1,5 +1,6 @@
 name,url,page_template,link_pattern,pages,min_price,max_price,render,city,active,notes
-MVGM Amsterdam,https://ikwilhuren.nu/aanbod/amsterdam/?sort=aanbodDESC,https://ikwilhuren.nu/aanbod/amsterdam/?sort=aanbodDESC&page={n},/object/amsterdam-,3,933,1460,no,Amsterdam,yes,Institutional. Biggest single feed.
+B'mine (Bercylaan) - DREAM,https://ikwilhuren.nu/complex/4456-b-mine-te-amsterdam-11a9473ad9829045c6e2973979ed784a/,,/object/amsterdam-1031kp-,1,900,1500,no,Amsterdam,yes,Dream complex. Its own MVGM page lists every flat it has free - so a new one can't hide in the long list.
+MVGM Amsterdam (all pages),https://ikwilhuren.nu/aanbod/amsterdam/,https://ikwilhuren.nu/aanbod/amsterdam/?page={n},/object/amsterdam-,30,933,1460,no,Amsterdam,yes,Institutional. Biggest single feed. Reads every page: MVGM ignores the sort for visitors who are not signed in so 3 pages missed new flats.
 vb&t Amsterdam,https://vbtverhuurmakelaars.nl/woningen,https://vbtverhuurmakelaars.nl/woningen/{n},/woning/amsterdam-,10,933,1460,no,Amsterdam,yes,Institutional. Carries Bouwinvest and Amvest stock too.
 Dear North (Buiksloterham),https://apartmentfinder.dearnorth.nl/,,/woning/,1,933,1460,no,,yes,Single Amsterdam building.
 Eigen Haard middenhuur,https://www.eigenhaard.nl/te-huur/vrije-sector-huur/zoek,,-amsterdam-,1,933,1264,no,Amsterdam,yes,One of only two corporations with a public listings page.
