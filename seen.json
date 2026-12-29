@@ -630,6 +630,7 @@
   "spaklerweg|1228|61": "2026-12-22|vb&t Amsterdam",
   "terletstraat|960|53": "2026-12-17|Eigen Haard middenhuur",
   "trompenburgstraat|1228|58": "2026-12-22|de Alliantie middensegment",
+  "tweede jan steenstraat|1263|105": "2026-12-29|de Alliantie middensegment",
   "wingerdweg|1125|65": "2026-12-24|Eigen Haard middenhuur",
   "zwanenplein|960|43": "2026-12-22|Eigen Haard middenhuur"
  },
@@ -638,6 +639,7 @@
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/jacob-van-lennepkade-332-2": "2026-12-17",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/trompenburgstraat-16-f": "2026-12-22",
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/tweede-jan-steenstraat-80-1": "2026-12-29",
   "https://ikwilhuren.nu/object/amsterdam-1016xp-250-nieuwe-passeerdersstraat-0ed83f1510397b056939af06791dd48b/": "2026-12-24",
   "https://ikwilhuren.nu/object/amsterdam-1033sn-18-f2-mt-lincolnweg-cb678ef56e45b33c03999395f1b3f512/": "2026-12-28",
   "https://ikwilhuren.nu/object/amsterdam-1043ch-76-heathrowstraat-58467391f88bd8fdcff9c5706c61d654/": "2026-12-18",
@@ -667,7 +669,8 @@
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/nieuwe-oostenburgerstraat-16-a": "2026-12-16",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/pampuslaan-180": "2026-12-18",
   "https://ik-zoek.de-alliantie.nl/huren/amsterdam/scheldestraat-78-2": "2026-12-18",
-  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/trompenburgstraat-16-f": "2026-12-22"
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/trompenburgstraat-16-f": "2026-12-22",
+  "https://ik-zoek.de-alliantie.nl/huren/amsterdam/tweede-jan-steenstraat-80-1": "2026-12-29"
  },
  "vb&t Amsterdam": {
   "https://vbtverhuurmakelaars.nl/woning/amsterdam-ceramiquelaan-565": "2026-12-15",
